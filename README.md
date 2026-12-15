@@ -3,7 +3,7 @@
 Backend for [Kalamboot](https://kalamboot.ir) — a Persian-language Connections puzzle game. Players group 16 words into 4 categories of 4, with 4 lives to spare.
 
 > **Live game:** [kalamboot.ir](https://kalamboot.ir)  
-> **Frontend repo:** [Dev-By-Deadlines/parsi-connections](https://github.com/Dev-By-Deadlines/parsi-connections)
+> **Frontend repo:** [Dev-By-Deadlines/parsi-connections](https://github.com/Dev-By-Deadlines/Kalamboot.Client)
 
 ## Tech Stack
 
